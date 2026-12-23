@@ -1,7 +1,7 @@
 <!-- PROFILE README | Thanmay R. -->
 
 <div align="center">
-  <img src="https://avatars.githubusercontent.com/u/177660131?v=4" width="180" alt="Thanmay's GitHub profile photo" />
+  <img src="./assets/thanmay-profile.jpg" width="180" alt="Thanmay's GitHub profile photo" />
   <h1>Thanmay R.</h1>
   <p><b>Information Science & Engineering Student</b> · VVCE, Mysuru</p>
   <p>
