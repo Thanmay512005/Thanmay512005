@@ -1,105 +1,207 @@
-<!-- PROFILE README | Thanmay R. -->
+<!-- =========================================================
+     THANMAY R. | GITHUB PROFILE
+     Profile README: github.com/Thanmay512005
+     ========================================================= -->
 
 <div align="center">
-  <img src="./assets/thanmay-profile.jpg" width="180" alt="Thanmay's GitHub profile photo" />
-  <h1>Thanmay R.</h1>
-  <p><b>Information Science & Engineering Student</b> · VVCE, Mysuru</p>
-  <p>
-    <a href="https://github.com/Thanmay512005"><img src="https://img.shields.io/badge/GitHub-Thanmay512005-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
-    <img src="https://img.shields.io/badge/STATUS-Learning%20%26%20Building-0A7B55?style=for-the-badge" alt="Learning and building" />
-  </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,45:0f766e,100:22c55e&height=230&section=header&text=Thanmay%20R.&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Information%20Science%20%26%20Engineering%20%7C%20Developer%20%7C%20Lifelong%20Learner&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Animated profile banner" />
+
+<a href="https://github.com/Thanmay512005">
+  <img src="https://github.com/Thanmay512005.png" width="132" height="132" alt="Thanmay GitHub avatar" />
+</a>
+
+# Hey there, I'm Thanmay! 👋
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=850&color=2DD4BF&center=true&vCenter=true&width=720&lines=Information+Science+%26+Engineering+Student;Building+practical+software+and+AI+projects;Exploring+RAG%2C+Cloud%2C+DevOps+%26+Security;Learn+continuously.+Build+consistently." alt="Animated introduction" />
+
+<p>
+  <a href="https://github.com/Thanmay512005"><img src="https://img.shields.io/badge/GitHub-Thanmay512005-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
+  <a href="https://github.com/Thanmay512005?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-0f766e?style=for-the-badge&logo=github" alt="Repositories" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Thanmay512005&style=for-the-badge&color=0f766e&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
+
 </div>
 
-<table>
-  <tr>
-    <td width="100%">
-      <h3>&gt; SYSTEM PROFILE</h3>
-      <pre>
-thanmay@github:~$ whoami
-Thanmay R. — ISE undergraduate
+---
 
-thanmay@github:~$ education
-Vidyavardhaka College of Engineering (VVCE)
-Mysuru, Karnataka
+## 👨‍💻 About Me
 
-thanmay@github:~$ interests
-Software Development | Generative AI | RAG
-Cloud Technologies | DevOps | Cybersecurity
+I'm a final-year **B.E. Information Science & Engineering** student at **Vidyavardhaka College of Engineering (VVCE), Mysuru**. I enjoy turning ideas into working projects and learning technologies by building with them.
 
-thanmay@github:~$ currently
-Building projects • Learning by doing
-Exploring practical AI and secure systems
+- 🎓 **Education:** B.E. in Information Science & Engineering — VVCE, Mysuru, Karnataka
+- 🤖 **Exploring:** Generative AI, Retrieval-Augmented Generation (RAG) and intelligent applications
+- 🔐 **Interested in:** Cybersecurity, behavioural authentication and secure systems
+- ☁️ **Learning:** Cloud technologies, automation and CI/CD
+- 🧩 **Approach:** Build, test, improve and document
 
-thanmay@github:~$ motto
-Learn continuously. Build consistently.
-      </pre>
-    </td>
-  </tr>
-</table>
+## 🛠️ Tech Stack
+
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,java,c,js&theme=dark" alt="Python, Java, C and JavaScript" />
+
+**Web Development**
+
+<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,vite&theme=dark" alt="HTML, CSS, React, Node.js and Vite" />
+
+**AI, Data & Backend**
+
+<img src="https://skillicons.dev/icons?i=fastapi,mysql,mongodb&theme=dark" alt="FastAPI, MySQL and MongoDB" />
+
+**Cloud, DevOps & Tools**
+
+<img src="https://skillicons.dev/icons?i=gcp,docker,jenkins,github,git,linux,vscode&theme=dark" alt="Google Cloud, Docker, Jenkins, GitHub, Git, Linux and VS Code" />
+
+</div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=2FBA83&center=true&vCenter=true&width=650&lines=Hello%2C+World!+%F0%9F%91%8B;Building+projects+and+learning+every+day;Code.+Create.+Improve.+Repeat." alt="Typing introduction" />
+  <img src="https://img.shields.io/badge/AI-Gemini%20%7C%20RAG-4285F4?style=flat-square" alt="AI tools" />
+  <img src="https://img.shields.io/badge/Vector%20Search-ChromaDB-0F766E?style=flat-square" alt="ChromaDB" />
+  <img src="https://img.shields.io/badge/ML-Scikit--learn-F7931E?style=flat-square" alt="Machine learning" />
+  <img src="https://img.shields.io/badge/Testing-Pytest-0A9EDC?style=flat-square" alt="Pytest" />
 </p>
 
 ---
 
-## About Me
+## 🚀 Featured Projects
 
-- 🎓 B.E. Information Science & Engineering student at **VVCE, Mysuru**.
-- 💻 Interested in practical software development and problem solving.
-- 🤖 Exploring **Generative AI**, **Retrieval-Augmented Generation (RAG)** and intelligent applications.
-- ☁️ Learning cloud technologies, CI/CD workflows and developer tools.
-- 🔐 Interested in cybersecurity and secure systems.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## Tech Stack
+### 🧭 TravelMate Karnataka
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,python,c,js,html,css,nodejs,mysql,mongodb,gcp,docker,jenkins,git,github,linux,vscode&theme=dark" alt="Technologies and tools" />
-</p>
+**RAG-powered travel assistant**
 
-**AI / Data:** Google Gemini · ChromaDB · Sentence Transformers · RAG
+A Karnataka-focused AI assistant that retrieves relevant travel information and generates grounded answers with source references.
 
-## Projects
+- Semantic search with Sentence Transformers and ChromaDB
+- Gemini-powered contextual responses
+- Document ingestion and source-aware answers
+- Streamlit interface
 
-### [TravelMate Karnataka — RAG Travel Assistant](https://github.com/Thanmay512005/GenAI)
-A Karnataka-focused travel assistant using retrieval-augmented generation.
-- Semantic retrieval with **ChromaDB** and **Sentence Transformers**.
-- Uses **Google Gemini** to generate answers grounded in retrieved context.
-- Built with **Python** and **Streamlit**.
+**Stack:** Python · RAG · Gemini · ChromaDB · Streamlit
 
-Python · Streamlit · Gemini · ChromaDB · RAG
+<a href="https://github.com/Thanmay512005/Travelmate---Karnataka"><img src="https://img.shields.io/badge/Explore_Project-0f766e?style=for-the-badge&logo=github" alt="Explore TravelMate" /></a>
 
-### [Food Delivery — CI/CD Demo](https://github.com/Thanmay512005/food-delivery-cicd)
-A food-delivery application repository focused on CI/CD concepts and automated delivery workflows.
+</td>
+<td width="50%" valign="top">
 
-DevOps · CI/CD
+### 🛡️ Sentinel
 
-### [Multi-modal Behavior Security System](https://github.com/Thanmay512005/Multi-modal-behavior-security-system)
-A behavioral-authentication prototype exploring keystroke dynamics and mouse interaction patterns.
+**Multimodal Behavioural Security System**
 
-Python · Machine Learning · React · Cybersecurity
+A research prototype for continuous, risk-adaptive verification using interaction behaviour.
 
-## GitHub Activity
+- Keystroke timing and mouse behaviour features
+- Behavioural baseline and anomaly scoring
+- Risk-based step-up TOTP verification
+- React dashboard and Python backend
+
+**Stack:** Python · Machine Learning · React · FastAPI · SQLite
+
+<a href="https://github.com/Thanmay512005/Multi-modal-behavior-security-system"><img src="https://img.shields.io/badge/Explore_Project-0f766e?style=for-the-badge&logo=github" alt="Explore Sentinel" /></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🍔 QuickBite
+
+**Food Delivery & DevOps Observability**
+
+A full-stack food ordering application combined with CI/CD automation and monitoring.
+
+- React frontend and Node.js API
+- MongoDB-backed orders and menu
+- GitHub Actions CI/CD workflow
+- Prometheus metrics and Grafana dashboards
+
+**Stack:** React · Node.js · MongoDB · Docker · Prometheus · Grafana
+
+<a href="https://github.com/Thanmay512005/food-delivery-cicd"><img src="https://img.shields.io/badge/Explore_Project-0f766e?style=for-the-badge&logo=github" alt="Explore QuickBite" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🧠 Generative AI & RAG
+
+**AI application experiments**
+
+A separate repository containing an earlier Karnataka travel RAG implementation and related project resources.
+
+- Retrieval-based question answering
+- Local vector search
+- Gemini response generation
+- Source-grounded answers
+
+**Stack:** Python · Gemini · Sentence Transformers · ChromaDB
+
+<a href="https://github.com/Thanmay512005/GenAI"><img src="https://img.shields.io/badge/Explore_Repository-0f766e?style=for-the-badge&logo=github" alt="Explore GenAI" /></a>
+
+</td>
+</tr>
+</table>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Thanmay512005&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Thanmay512005&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thanmay512005&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
+  <a href="https://github.com/Thanmay512005?tab=repositories"><b>View all repositories →</b></a>
 </p>
 
-## Contribution Snake
+---
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Thanmay512005/Thanmay512005/output/github-contribution-grid-snake.svg" alt="Contribution graph animation" />
-</p>
+## 🎓 Education & Certifications
 
-## Connect
+| Qualification | Institution |
+|---|---|
+| B.E. — Information Science & Engineering | Vidyavardhaka College of Engineering (VVCE), Mysuru |
+| Pre-University (PUC) | Gopalswamy P.U. College |
+| SSLC | Shree Mahaveer Jain Vidyalaya |
 
-<p align="center">
-  <a href="https://github.com/Thanmay512005"><img src="https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
-</p>
+**Certifications**
+- Google Cloud Career Launchpad — Cloud Engineer track
+- Google Cloud Career Launchpad — Cybersecurity track
+- Programming in C — Infosys Springboard
 
-<p align="center">while (learning) { build(); experiment(); improve(); }</p>
-<p align="center">Thanks for visiting my profile! ✨</p>
+---
+
+## 📊 GitHub at a Glance
+
+<div align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Thanmay512005&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=2DD4BF&icon_color=2DD4BF" alt="GitHub statistics" />
+  <img height="175" src="https://github-readme-streak-stats.herokuapp.com/?user=Thanmay512005&theme=tokyonight&hide_border=true&background=0D1117&ring=2DD4BF&fire=2DD4BF&currStreakLabel=2DD4BF" alt="GitHub contribution streak" />
+</div>
+
+<div align="center">
+  <img width="58%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thanmay512005&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=2DD4BF" alt="Most used programming languages" />
+</div>
+
+<div align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Thanmay512005&bg_color=0d1117&color=2dd4bf&line=0f766e&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+</div>
+
+---
+
+## 🐍 Contribution Animation
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Thanmay512005/Thanmay512005/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution snake" />
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+  <a href="https://github.com/Thanmay512005"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:thanmay@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</div>
+
+<div align="center">
+  <br />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22c55e,55:0f766e,100:101827&height=120&section=footer" width="100%" alt="Animated footer" />
+  <b>Code • Create • Learn • Repeat</b>
+</div>
