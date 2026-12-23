@@ -5,10 +5,8 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,45:0f766e,100:22c55e&height=230&section=header&text=Thanmay%20R.&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Information%20Science%20%26%20Engineering%20%7C%20Developer%20%7C%20Lifelong%20Learner&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Animated profile banner" />
 
 <a href="https://github.com/Thanmay512005">
-  <img src="https://github.com/Thanmay512005.png" width="132" height="132" alt="Thanmay GitHub avatar" />
 </a>
 
 # Hey there, I'm Thanmay! 👋
@@ -201,6 +199,5 @@ A separate repository containing an earlier Karnataka travel RAG implementation 
 
 <div align="center">
   <br />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22c55e,55:0f766e,100:101827&height=120&section=footer" width="100%" alt="Animated footer" />
   <b>Code • Create • Learn • Repeat</b>
 </div>
